@@ -1,0 +1,528 @@
+/* Адаптивность для круглосуточных тарифов */
+
+
+@media (max-width: 1200px) {
+  .pricing-schedule th,
+  .pricing-schedule td {
+    padding: 18px 12px;
+  }
+
+  .price-cell .price {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .pricing-schedule th,
+  .pricing-schedule td {
+    padding: 15px 10px;
+    font-size: 0.9rem;
+  }
+
+  .price-cell .price {
+    font-size: 1.4rem;
+  }
+
+  .price-cell.package .price {
+    font-size: 1.6rem;
+  }
+
+  .advantages-24-7 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing-schedule th,
+  .pricing-schedule td {
+    padding: 12px 8px;
+    font-size: 0.85rem;
+  }
+
+  .price-cell .price {
+    font-size: 1.2rem;
+  }
+
+  .price-cell.package .price {
+    font-size: 1.3rem;
+  }
+
+  .time-label {
+    font-size: 0.7rem;
+  }
+
+  .advantages-24-7 {
+    grid-template-columns: 1fr;
+  }
+
+  .discounts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pricing-24-7 {
+    padding: 20px 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .pricing-schedule {
+    font-size: 0.8rem;
+  }
+
+  .pricing-schedule th:nth-child(4),
+  .pricing-schedule td:nth-child(4),
+  .pricing-schedule th:nth-child(5),
+  .pricing-schedule td:nth-child(5) {
+    display: none;
+  }
+
+  .discounts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .price-cell {
+    min-height: 80px;
+  }
+}
+
+/* Адаптивность карусели */
+@media (max-width: 1200px) {
+  .game-item {
+    flex: 0 0 calc(33.333% - 14px);
+  }
+}
+
+@media (max-width: 992px) {
+  .game-item {
+    flex: 0 0 calc(50% - 10px);
+  }
+
+  .prev-btn {
+    left: 10px;
+  }
+
+  .next-btn {
+    right: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .available-games-carousel {
+    padding: 20px;
+  }
+
+  .game-item {
+    flex: 0 0 calc(100% - 0px);
+  }
+
+  .carousel-nav-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .prev-btn {
+    left: 5px;
+  }
+
+  .next-btn {
+    right: 5px;
+  }
+
+  .category-filters {
+    gap: 8px;
+  }
+
+  .category-filter {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .games-title {
+    font-size: 1.6rem;
+  }
+
+  .games-subtitle {
+    font-size: 1rem;
+  }
+
+  .category-filters {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h2 {
+    font-size: 2.2rem;
+  }
+
+  .page-title {
+    font-size: 2rem;
+  }
+
+  .cookie-notification {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+  }
+
+  /* Карусель доступных игр */
+  .available-games-carousel {
+    margin-bottom: 50px;
+    padding: 30px;
+    background-color: var(--dark-gray);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .games-title {
+    font-size: 2rem;
+    color: var(--light-purple);
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .games-subtitle {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+  }
+
+  .games-carousel-wrapper {
+    position: relative;
+    margin-bottom: 30px;
+  }
+
+  .games-track {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px 0;
+    scrollbar-width: none; /* Firefox */
+  }
+
+  .games-track::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+  }
+
+  .game-item {
+    flex: 0 0 calc(25% - 15px);
+    min-width: 280px;
+  }
+
+  .game-card-inner {
+    background-color: var(--medium-gray);
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+  }
+
+  .game-card-inner:hover {
+    border-color: var(--purple);
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(108, 99, 255, 0.2);
+  }
+
+  .game-cover {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+  }
+
+  .game-genre {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: var(--purple);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+  }
+
+  .game-content {
+    padding: 20px;
+  }
+
+  .game-content h4 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    color: var(--text);
+  }
+
+  .game-description {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+    line-height: 1.4;
+    height: 40px;
+    overflow: hidden;
+  }
+
+  .game-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--light-gray);
+  }
+
+  .game-platform,
+  .game-players {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+  }
+
+  .game-platform i,
+  .game-players i {
+    margin-right: 5px;
+    color: var(--purple);
+  }
+
+  .game-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .game-tag {
+    background-color: rgba(108, 99, 255, 0.1);
+    color: var(--light-purple);
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 500;
+  }
+
+  /* Кнопки навигации карусели */
+  .carousel-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    background-color: var(--purple);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    z-index: 10;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+
+  .carousel-nav-btn:hover {
+    background-color: var(--light-purple);
+    transform: translateY(-50%) scale(1.1);
+  }
+
+  .carousel-nav-btn:disabled {
+    background-color: var(--light-gray);
+    cursor: not-allowed;
+    transform: translateY(-50%);
+  }
+
+  .prev-btn {
+    left: -25px;
+  }
+
+  .next-btn {
+    right: -25px;
+  }
+
+  /* Индикатор прокрутки */
+  .scroll-indicator {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .scroll-bar {
+    width: 100%;
+    height: 6px;
+    background-color: var(--light-gray);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .scroll-progress {
+    height: 100%;
+    background: linear-gradient(90deg, var(--purple), var(--light-purple));
+    border-radius: 3px;
+    width: 40%;
+    transition: width 0.3s;
+  }
+
+  .scroll-info {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+  }
+
+  /* Категории игр */
+  .game-categories {
+    margin-top: 30px;
+  }
+
+  .category-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .category-filter {
+    padding: 10px 20px;
+    background-color: var(--medium-gray);
+    color: var(--text);
+    border: 2px solid var(--light-gray);
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .category-filter:hover {
+    border-color: var(--purple);
+    background-color: rgba(108, 99, 255, 0.1);
+  }
+
+  .category-filter.active {
+    background-color: var(--purple);
+    color: white;
+    border-color: var(--purple);
+  }
+
+  /* Адаптивность карусели */
+  @media (max-width: 1200px) {
+    .game-item {
+      flex: 0 0 calc(33.333% - 14px);
+    }
+  }
+
+  @media (max-width: 992px) {
+    .game-item {
+      flex: 0 0 calc(50% - 10px);
+    }
+
+    .prev-btn {
+      left: 10px;
+    }
+
+    .next-btn {
+      right: 10px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .available-games-carousel {
+      padding: 20px;
+    }
+
+    .game-item {
+      flex: 0 0 calc(100% - 0px);
+    }
+
+    .carousel-nav-btn {
+      width: 40px;
+      height: 40px;
+      font-size: 1rem;
+    }
+
+    .prev-btn {
+      left: 5px;
+    }
+
+    .next-btn {
+      right: 5px;
+    }
+
+    .category-filters {
+      gap: 8px;
+    }
+
+    .category-filter {
+      padding: 8px 16px;
+      font-size: 0.9rem;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .games-title {
+      font-size: 1.6rem;
+    }
+
+    .games-subtitle {
+      font-size: 1rem;
+    }
+
+    .category-filters {
+      justify-content: flex-start;
+      overflow-x: auto;
+      padding-bottom: 10px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing-schedule th,
+  .pricing-schedule td {
+    padding: 12px 8px;
+    font-size: 0.85rem;
+  }
+
+  .price-cell .price {
+    font-size: 1.2rem;
+  }
+
+  .price-cell.package .price {
+    font-size: 1.3rem;
+  }
+
+  .time-label {
+    font-size: 0.7rem;
+  }
+
+  .advantages-24-7 {
+    grid-template-columns: 1fr;
+  }
+
+  .discounts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pricing-24-7 {
+    padding: 20px 15px;
+  }
+}
